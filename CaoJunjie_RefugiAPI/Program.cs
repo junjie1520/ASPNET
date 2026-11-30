@@ -29,9 +29,11 @@ builder.Services.AddControllers().AddJsonOptions(o =>
         } }
     };
 });
-
+// Services
 builder.Services.AddScoped<AnimalService>();
 builder.Services.AddScoped<AdoptantService>();
+
+// --------
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 var app = builder.Build();

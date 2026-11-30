@@ -13,7 +13,11 @@ public class AdoptantService
     {
         this.db = db;
     }
-
+    // ================== Actividad 1 ====================
+    
+    // Nivel completa
+    
+    // e. GET /api/adoptants/{dni}/animals
     public async Task<IActionResult> GetAnimalsPerDNI(string dni)
     {
         Adoptant? adoptant = await db.Adoptant.FirstOrDefaultAsync(a => a.DNI == dni);

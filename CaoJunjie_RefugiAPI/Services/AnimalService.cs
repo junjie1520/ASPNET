@@ -14,11 +14,17 @@ public class AnimalService
         this.db = db;
     }
     
+    // ================== Actividad 1 ====================
+    
+    // Nivel base
+    
+    // a. GET /api/animals
     public async Task<IActionResult> GetAnimals()
     {
         return new OkObjectResult(await db.Animal.ToListAsync());
     }
 
+    // b. GET /api/animals/{id}
     public async Task<IActionResult> GetAnimal(int id)
     {
         Animal? a = await db.Animal.FindAsync(id);
@@ -29,6 +35,9 @@ public class AnimalService
         return new OkObjectResult(a);
     }
 
+    // Nivel completa
+    
+    // c. GET /api/animals/disponibles/{especie}
     public async Task<IActionResult> GetDisponiblesEspecie(string especie)
     {
         if (!Enum.TryParse(especie, true, out Especie e))
@@ -43,6 +52,7 @@ public class AnimalService
         return new OkObjectResult(disponibles);
     }
 
+    // d. GET /api/animals/xip/{codi}
     public async Task<IActionResult> GetAnimalPerXip(string codi)
     {
         Animal? a = await db.Animal.FirstOrDefaultAsync(a => a.Xip.Codi == codi);
@@ -53,6 +63,9 @@ public class AnimalService
         return new OkObjectResult(a);
     }
 
+    // Nivel ampliación
+    
+    // f. GET /api/animals/cerca?text=
     public async Task<IActionResult> GetAnimalsPerNom(string text)
     {
         if (text.Trim().Length < 2)
