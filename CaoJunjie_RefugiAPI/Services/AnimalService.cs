@@ -60,6 +60,6 @@ public class AnimalService
             return new NotFoundObjectResult($"El text té menys de 2 caràcters");
         }
 
-        return new OkObjectResult(db.Animal.Where(a => a.Nom.ToLower().Contains(text.ToLower())).ToListAsync());
+        return new OkObjectResult(await db.Animal.Where(a => a.Nom.ToLower().Contains(text.ToLower())).ToListAsync());
     }
 }
