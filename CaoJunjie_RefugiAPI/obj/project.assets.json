@@ -2991,11 +2991,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\26-27\\Backend\\aspnet\\InstitutApp\\RefugiApp\\RefugiApp.csproj",
-      "projectName": "RefugiApp",
-      "projectPath": "E:\\26-27\\Backend\\aspnet\\InstitutApp\\RefugiApp\\RefugiApp.csproj",
+      "projectUniqueName": "E:\\26-27\\Backend\\aspnet\\InstitutApp\\CaoJunjie_RefugiAPI\\CaoJunjie_RefugiAPI.csproj",
+      "projectName": "CaoJunjie_RefugiAPI",
+      "projectPath": "E:\\26-27\\Backend\\aspnet\\InstitutApp\\CaoJunjie_RefugiAPI\\CaoJunjie_RefugiAPI.csproj",
       "packagesPath": "C:\\Users\\ies\\.nuget\\packages\\",
-      "outputPath": "E:\\26-27\\Backend\\aspnet\\InstitutApp\\RefugiApp\\obj\\",
+      "outputPath": "E:\\26-27\\Backend\\aspnet\\InstitutApp\\CaoJunjie_RefugiAPI\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ies\\AppData\\Roaming\\NuGet\\NuGet.Config",

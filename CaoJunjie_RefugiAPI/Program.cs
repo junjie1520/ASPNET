@@ -1,8 +1,9 @@
 using System.Reflection;
 using System.Text.Json.Serialization;
 using System.Text.Json.Serialization.Metadata;
+using CaoJunjie_API.Data;
+using CaoJunjie_API.Services;
 using Microsoft.EntityFrameworkCore;
-using RefugiApp;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<RefugiContext>(o =>
@@ -28,21 +29,18 @@ builder.Services.AddControllers().AddJsonOptions(o =>
         } }
     };
 });
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-builder.Services.AddOpenApi();
 
+builder.Services.AddScoped<AnimalService>();
+builder.Services.AddScoped<AdoptantService>();
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
 var app = builder.Build();
-
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
-{
-    app.MapOpenApi();
-}
-
-app.UseHttpsRedirection();
-
-app.UseAuthorization();
-
+app.UseSwagger();
+app.UseSwaggerUI();
 app.MapControllers();
-
+using (var scope = app.Services.CreateScope())
+{
+    var context = scope.ServiceProvider.GetRequiredService<RefugiContext>();
+    context.Database.EnsureCreated();
+}
 app.Run();

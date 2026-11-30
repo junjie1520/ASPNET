@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GzPucfouAvY=",
+  "dgSpecHash": "qZo8EUTjJiU=",
   "success": true,
-  "projectFilePath": "E:\\26-27\\Backend\\aspnet\\InstitutApp\\RefugiApp\\RefugiApp.csproj",
+  "projectFilePath": "E:\\26-27\\Backend\\aspnet\\InstitutApp\\CaoJunjie_RefugiAPI\\CaoJunjie_RefugiAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ies\\.nuget\\packages\\castle.core\\5.2.1\\castle.core.5.2.1.nupkg.sha512",
     "C:\\Users\\ies\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",

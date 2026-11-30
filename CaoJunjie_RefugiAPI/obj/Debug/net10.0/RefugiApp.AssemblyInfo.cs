@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RefugiApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+33430356318627031f181daf2f9d37b1629757e3")]
 [assembly: System.Reflection.AssemblyProductAttribute("RefugiApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RefugiApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

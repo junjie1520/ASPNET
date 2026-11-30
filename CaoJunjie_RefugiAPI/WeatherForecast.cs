@@ -1,4 +1,4 @@
-namespace InstitutApp;
+namespace CaoJunjie_API;
 
 public class WeatherForecast
 {

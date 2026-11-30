@@ -1,4 +1,4 @@
-﻿namespace RefugiApp.Model;
+﻿namespace CaoJunjie_API.Model;
 
 public enum Torn
 {

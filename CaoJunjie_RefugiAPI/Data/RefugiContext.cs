@@ -1,7 +1,7 @@
-﻿using RefugiApp.Model;
+﻿using CaoJunjie_API.Model;
 using Microsoft.EntityFrameworkCore;
 
-namespace RefugiApp;
+namespace CaoJunjie_API.Data;
 
 public class RefugiContext:DbContext
 {

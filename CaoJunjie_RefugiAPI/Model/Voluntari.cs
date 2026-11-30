@@ -2,7 +2,7 @@
 using System.Text.Json.Serialization;
 using Microsoft.EntityFrameworkCore;
 
-namespace RefugiApp.Model;
+namespace CaoJunjie_API.Model;
 
 [Index(nameof(Nom), IsUnique = true)]
 public class Voluntari

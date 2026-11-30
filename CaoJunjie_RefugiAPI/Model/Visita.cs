@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 
-namespace RefugiApp.Model;
+namespace CaoJunjie_API.Model;
 
 public class Visita
 {

@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RefugiApp", "RefugiApp\RefugiApp.csproj", "{AB79D9C2-4D71-473D-96B7-0B7909B223E3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CaoJunjie_RefugiAPI", "CaoJunjie_RefugiAPI\CaoJunjie_RefugiAPI.csproj", "{AB79D9C2-4D71-473D-96B7-0B7909B223E3}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
