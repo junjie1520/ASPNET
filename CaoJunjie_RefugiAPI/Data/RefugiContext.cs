@@ -21,7 +21,7 @@ public class RefugiContext:DbContext
             .WithOne(a => a.Animal)
             .HasForeignKey<Animal>("XipID")
             .IsRequired()
-            .OnDelete(DeleteBehavior.Restrict);
+            .OnDelete(DeleteBehavior.Cascade);
 
         modelBuilder.Entity<Animal>()
             .Property(a => a.Especie)

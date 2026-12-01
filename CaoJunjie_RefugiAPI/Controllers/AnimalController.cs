@@ -1,4 +1,5 @@
 ﻿using System.Xml.Serialization;
+using CaoJunjie_API.DTOs;
 using CaoJunjie_API.Services;
 using Microsoft.AspNetCore.Mvc;
 
@@ -44,5 +45,21 @@ public class AnimalController
         return await _animalService.GetAnimalsPerNom(text);
     }
 
+    [HttpPost]
+    public async Task<IActionResult> CrearAnimal(AnimalDTO dto)
+    {
+        return await _animalService.CrearAnimal(dto);
+    }
 
+    [HttpDelete("{id}")]
+    public async Task<IActionResult> EliminarAnimal(int id)
+    {
+        return await _animalService.EliminarAnimal(id);
+    }
+
+    [HttpPut("{id}")]
+    public async Task<IActionResult> ModificarAnimal(int id, [FromQuery] string? nom, [FromQuery] double? pes)
+    {
+        return await _animalService.ModificarAnimal(id, nom, pes);
+    }
 }
